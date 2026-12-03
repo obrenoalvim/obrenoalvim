@@ -1,6 +1,6 @@
 {
   "username": "obrenoalvim",
-  "fetched_at": "2026-12-02T02:43:32.192012+00:00",
+  "fetched_at": "2026-12-03T07:31:53.410243+00:00",
   "days": [
     {
       "date": "2025-11-30",
@@ -1473,10 +1473,14 @@
     {
       "date": "2026-12-02",
       "level": 1
+    },
+    {
+      "date": "2026-12-03",
+      "level": 0
     }
   ],
   "stats": {
-    "current_streak": 133,
+    "current_streak": 0,
     "longest_streak": 133,
     "best_day": {
       "date": "2026-06-23",
