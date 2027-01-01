@@ -48,7 +48,8 @@ def compute_stats(days):
         else:
             running_streak = 0
 
-    for day in reversed(days):
+    finished = days[:-1] if days and days[-1]["level"] == 0 else days
+    for day in reversed(finished):
         if day["level"] > 0:
             current_streak += 1
         else:
